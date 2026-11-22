@@ -2,7 +2,7 @@
 #%%
 import pandas as pd
 import matplotlib.pyplot as plt
-df = pd.read_csv("clean_class_survey_v2.csv")
+df = pd.read_csv("TF_clean_class_survey_v2.csv")
 # %%
 d = df.dropna(subset=['hours_sleep', 'minutes_gaming']) #Only keeps students who answered both
 fig, axes = plt.subplots(1, 2, figsize=(10, 4)) #axes[0] = left chart and axes[1] = right chart
