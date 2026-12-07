@@ -1,0 +1,52 @@
+FIELD NOTES 5 things i know now 
+
+1. Overall, Store 4 does the best, whether because of location or quality or supply, we don't know.
+2. Overall, Store 5 does the worst. It may be because of location, maybe it's a new store, maybe it's just bad, I don't know.
+3. The Deli Department does the best in total sales.
+
+
+
+
+
+
+
+
+
+
+
+
+
+QUESTION: Which department of each store got the most refunds? When you do that, are those refunds by 1 household or SEG_ID OR do smt on which department overall has the most refunds.
+Make 6 graphs, 1 for how many refunds came from each store, and the other 5 are focusing on their own store and they focus on if the store has refunds and which department do the refunds apply to.
+
+My finding is that Store 1 had 36 refunds, Store 2 had 23, Store 3 had 24, Store 4 had 42, Store 5 had 25 refunds, but with none in the bakery. This is based off of 144 unique households.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
